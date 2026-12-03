@@ -1,0 +1,208 @@
+/*
+ * Quiet Light for MarkEdit - Light
+ * Requires MarkEdit v1.38.0+. Preserves font family, size, and spacing settings.
+ *
+ * Palette and highlighting adapted from @uiw/codemirror-theme-quietlight v4.24.1:
+ * https://github.com/uiwjs/react-codemirror
+ *
+ * MIT License
+ *
+ * Copyright (c) 2021 uiw
+ * Copyright (c) 2025 MarkEdit.app
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE.
+ */
+
+@media (prefers-color-scheme: light) {
+  .cm-editor {
+    --markedit-editor-color: #333333;
+    --markedit-editor-background-color: #F5F5F5;
+    --markedit-caret-color: #54494B;
+    --markedit-selection-background-color: #C9D0D9;
+    --markedit-selection-match-color: #333333;
+    --markedit-selection-match-background-color: #C9D0D9;
+    --markedit-search-match-color: #333333;
+    --markedit-search-match-background-color: #C9D0D9;
+    --markedit-search-match-outline: 1px solid #54494B;
+    --markedit-search-match-selected-color: #333333;
+    --markedit-search-match-selected-background-color: #C9D0D9;
+    --markedit-search-match-selected-box-shadow: none;
+    --markedit-bracket-match-color: #333333;
+    --markedit-bracket-match-background-color: #e4f6d4;
+    --markedit-bracket-match-outline: 1px solid #54494B;
+    --markedit-bracket-match-box-shadow: none;
+    --markedit-gutter-color: #333333;
+    --markedit-gutter-background-color: #F5F5F5;
+    --markedit-gutter-active-color: #333333;
+    --markedit-gutter-active-background-color: #79ff002b;
+    --markedit-fold-color: rgba(51, 51, 51, 0.6);
+    --markedit-fold-placeholder-background-color: transparent;
+    --markedit-invisibles-color: rgba(51, 51, 51, 0.6);
+    --markedit-invisibles-selected-color: rgba(51, 51, 51, 0.6);
+    --markedit-line-active-background-color: #79ff002b;
+    --markedit-line-active-box-shadow: none;
+    --markedit-completion-background: rgba(245, 245, 245, 0.6);
+    --markedit-completion-border-color: rgba(51, 51, 51, 0.3);
+    --markedit-completion-selected-color: #333333;
+    --markedit-completion-selected-background: rgba(51, 51, 51, 0.1);
+    --markedit-completion-match-color: #AA3731;
+    --markedit-completion-match-text-shadow: none;
+    --markedit-preview-button-color: #AAAAAA;
+    --markedit-preview-button-hover-background-color: rgba(51, 51, 51, 0.1);
+
+    --markedit-markdown-heading-color: #AA3731;
+    --markedit-markdown-heading-text-shadow: none;
+    --markedit-markdown-quote-color: #333333;
+    --markedit-markdown-quote-text-shadow: none;
+    --markedit-markdown-quote-uniform-color: #333333;
+    --markedit-markdown-quote-uniform-text-shadow: none;
+    --markedit-markdown-bold-color: #333333;
+    --markedit-markdown-bold-text-shadow: none;
+    --markedit-markdown-italic-color: #333333;
+    --markedit-markdown-italic-text-shadow: none;
+    --markedit-markdown-inline-code-color: #333333;
+    --markedit-markdown-inline-code-text-shadow: none;
+    --markedit-markdown-divider-color: #333333;
+    --markedit-markdown-divider-text-shadow: none;
+    --markedit-markdown-code-info-color: #AA3731;
+    --markedit-markdown-code-info-text-shadow: none;
+    --markedit-markdown-marker-color: #448C27;
+    --markedit-markdown-marker-text-shadow: none;
+    --markedit-markdown-task-marker-color: #448C27;
+    --markedit-markdown-task-marker-text-shadow: none;
+    --markedit-markdown-link-text-shadow: none;
+    --markedit-markdown-link-destination-color: #4B69C6;
+    --markedit-markdown-link-destination-text-shadow: none;
+    --markedit-markdown-inline-code-background-color: rgba(51, 51, 51, 0.08);
+    --markedit-markdown-code-block-background-color: transparent;
+    --markedit-markdown-frontmatter-background-color: transparent;
+    --markedit-markdown-table-background-color: transparent;
+    --markedit-markdown-bold-font-weight: bold;
+    --markedit-markdown-italic-font-style: italic;
+    --markedit-markdown-heading1-font-weight: bold;
+    --markedit-markdown-heading2-font-weight: bold;
+    --markedit-markdown-heading3-font-weight: bold;
+    --markedit-markdown-heading4-font-weight: bold;
+    --markedit-markdown-heading5-font-weight: bold;
+    --markedit-markdown-heading6-font-weight: bold;
+
+    --markedit-syntax-name-color: #7A3E9D;
+    --markedit-syntax-name-text-shadow: none;
+    --markedit-syntax-name-definition-color: #7A3E9D;
+    --markedit-syntax-name-definition-text-shadow: none;
+    --markedit-syntax-meta-color: #AAAAAA;
+    --markedit-syntax-meta-text-shadow: none;
+    --markedit-syntax-meta-font-style: normal;
+    --markedit-syntax-processing-instruction-color: #448C27;
+    --markedit-syntax-processing-instruction-text-shadow: none;
+    --markedit-syntax-comment-color: #AAAAAA;
+    --markedit-syntax-comment-text-shadow: none;
+    --markedit-syntax-keyword-color: #4B69C6;
+    --markedit-syntax-keyword-text-shadow: none;
+    --markedit-syntax-keyword-definition-color: #4B69C6;
+    --markedit-syntax-keyword-definition-text-shadow: none;
+    --markedit-syntax-keyword-modifier-color: #9C5D27;
+    --markedit-syntax-keyword-modifier-text-shadow: none;
+    --markedit-syntax-keyword-control-color: #4B69C6;
+    --markedit-syntax-keyword-control-text-shadow: none;
+    --markedit-syntax-keyword-module-color: #4B69C6;
+    --markedit-syntax-keyword-module-text-shadow: none;
+    --markedit-syntax-self-color: #9C5D27;
+    --markedit-syntax-self-text-shadow: none;
+    --markedit-syntax-null-color: #4B69C6;
+    --markedit-syntax-null-text-shadow: none;
+    --markedit-syntax-unit-color: #4B69C6;
+    --markedit-syntax-unit-text-shadow: none;
+    --markedit-syntax-operator-color: #4B69C6;
+    --markedit-syntax-operator-text-shadow: none;
+    --markedit-syntax-keyword-operator-color: #4B69C6;
+    --markedit-syntax-keyword-operator-text-shadow: none;
+    --markedit-syntax-separator-color: #7A3E9D;
+    --markedit-syntax-separator-text-shadow: none;
+    --markedit-syntax-string-color: #448C27;
+    --markedit-syntax-string-text-shadow: none;
+    --markedit-syntax-string-special-color: #448C27;
+    --markedit-syntax-string-special-text-shadow: none;
+    --markedit-syntax-character-color: #7A3E9D;
+    --markedit-syntax-character-text-shadow: none;
+    --markedit-syntax-regular-expression-color: #4B69C6;
+    --markedit-syntax-regular-expression-text-shadow: none;
+    --markedit-syntax-escape-color: #4B69C6;
+    --markedit-syntax-escape-text-shadow: none;
+    --markedit-syntax-url-color: #4B69C6;
+    --markedit-syntax-url-text-shadow: none;
+    --markedit-syntax-atom-color: #7A3E9D;
+    --markedit-syntax-atom-text-shadow: none;
+    --markedit-syntax-boolean-color: #7A3E9D;
+    --markedit-syntax-boolean-text-shadow: none;
+    --markedit-syntax-number-color: #9C5D27;
+    --markedit-syntax-number-text-shadow: none;
+    --markedit-syntax-variable-color: #7A3E9D;
+    --markedit-syntax-variable-text-shadow: none;
+    --markedit-syntax-variable-local-color: #7A3E9D;
+    --markedit-syntax-variable-local-text-shadow: none;
+    --markedit-syntax-variable-definition-color: #7A3E9D;
+    --markedit-syntax-variable-definition-text-shadow: none;
+    --markedit-syntax-property-color: #AA3731;
+    --markedit-syntax-property-text-shadow: none;
+    --markedit-syntax-property-definition-color: #AA3731;
+    --markedit-syntax-property-definition-text-shadow: none;
+    --markedit-syntax-type-color: #7A3E9D;
+    --markedit-syntax-type-text-shadow: none;
+    --markedit-syntax-type-definition-color: #7A3E9D;
+    --markedit-syntax-type-definition-text-shadow: none;
+    --markedit-syntax-namespace-color: #9C5D27;
+    --markedit-syntax-namespace-text-shadow: none;
+    --markedit-syntax-class-color: #AA3731;
+    --markedit-syntax-class-text-shadow: none;
+    --markedit-syntax-attribute-color: #AA3731;
+    --markedit-syntax-attribute-text-shadow: none;
+    --markedit-syntax-annotation-color: #9C5D27;
+    --markedit-syntax-annotation-text-shadow: none;
+    --markedit-syntax-tag-color: #4B69C6;
+    --markedit-syntax-tag-text-shadow: none;
+    --markedit-syntax-label-color: #AA3731;
+    --markedit-syntax-label-text-shadow: none;
+    --markedit-syntax-constant-color: #9C5D27;
+    --markedit-syntax-constant-text-shadow: none;
+    --markedit-syntax-function-color: #AA3731;
+    --markedit-syntax-function-text-shadow: none;
+    --markedit-syntax-function-property-color: #AA3731;
+    --markedit-syntax-function-property-text-shadow: none;
+    --markedit-syntax-macro-color: #7A3E9D;
+    --markedit-syntax-macro-text-shadow: none;
+    --markedit-syntax-variable-special-color: #7A3E9D;
+    --markedit-syntax-variable-special-text-shadow: none;
+    --markedit-syntax-inserted-color: #448C27;
+    --markedit-syntax-inserted-text-shadow: none;
+    --markedit-syntax-deleted-color: #7A3E9D;
+    --markedit-syntax-deleted-text-shadow: none;
+    --markedit-syntax-changed-color: #9C5D27;
+    --markedit-syntax-changed-text-shadow: none;
+    --markedit-syntax-invalid-color: #cd3131;
+    --markedit-syntax-invalid-text-shadow: none;
+    --markedit-syntax-inserted-background-color: transparent;
+    --markedit-syntax-deleted-background-color: transparent;
+  }
+
+  /* Keep the quote prefix distinct from the otherwise uniform quote text. */
+  .cm-editor .cm-markedit-markdown-quote-marker {
+    --markedit-markdown-quote-uniform-color: var(--markedit-markdown-marker-color);
+  }
+}
